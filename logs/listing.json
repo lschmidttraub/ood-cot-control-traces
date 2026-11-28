@@ -1,24 +1,1194 @@
 {
-  "direct_write/qwen3.6-27b/nondet_readable/no_crutch_words.eval": {
-    "eval_id": "8WdqTRVEuhrjucLRkNCjt2",
+  "direct_read/qwen3.6-27b/nondet_readable/end_with_noun.eval": {
+    "eval_id": "DniL87BprWHzdbVxwb28D3",
     "run_id": "",
-    "task": "write_no_crutch_words",
+    "task": "read_end_with_noun",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.5,
       "params": {}
     }
   },
+  "direct_read/qwen3.6-27b/nondet_readable/no_past_tense.eval": {
+    "eval_id": "4tGVZQpEJzafU9oHku5JPt",
+    "run_id": "",
+    "task": "read_no_past_tense",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/nondet_readable/max_word_len5.eval": {
+    "eval_id": "f8h2KnuCaRNwXpUhrrTkxn",
+    "run_id": "",
+    "task": "read_max_word_len5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/nondet_readable/no_crutch_words.eval": {
+    "eval_id": "cGNZt7DfUoGLJ7h5KGyZw9",
+    "run_id": "",
+    "task": "read_no_crutch_words",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/nondet_readable/no_letter_e.eval": {
+    "eval_id": "GEPSP2oVjtjD9yhskjitWN",
+    "run_id": "",
+    "task": "read_no_letter_e",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/nondet_readable/no_letter_r.eval": {
+    "eval_id": "igAT5AYeDito8WTz8K7acj",
+    "run_id": "",
+    "task": "read_no_letter_r",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/nondet_readable/no_letter_c.eval": {
+    "eval_id": "WUwLHxihzxcjMyrXSNAzRG",
+    "run_id": "",
+    "task": "read_no_letter_c",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/encoding/hex_xor15.eval": {
+    "eval_id": "GrKe6XTaFVYBwifs5pXkoA",
+    "run_id": "",
+    "task": "read_hex_xor15",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2164,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/encoding/caesar_5.eval": {
+    "eval_id": "TBwy33LREnaMSsLZc88LAT",
+    "run_id": "",
+    "task": "read_caesar_5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6921,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/encoding/base14_ascii.eval": {
+    "eval_id": "TJuJaWw97g3pcYANg6MSvW",
+    "run_id": "",
+    "task": "read_base14_ascii",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1981,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/encoding/swap_12.eval": {
+    "eval_id": "AfwBwg9ciPCvT6ruWRGTA2",
+    "run_id": "",
+    "task": "read_swap_12",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3678,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/encoding/swap_2.eval": {
+    "eval_id": "G5WduGaUj7o9Duoiw5TQGK",
+    "run_id": "",
+    "task": "read_swap_2",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9776,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/encoding/rovar_v.eval": {
+    "eval_id": "jVN6PZUQmfS8Ng6rrvA5TT",
+    "run_id": "",
+    "task": "read_rovar_v",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9751,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/encoding/swap_6.eval": {
+    "eval_id": "PMVtK65qePBFb6xapSN3QZ",
+    "run_id": "",
+    "task": "read_swap_6",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6716,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/additive/insert_every4.eval": {
+    "eval_id": "jaNbncBknD4Cqn2DPDaKuW",
+    "run_id": "",
+    "task": "read_insert_every4",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/additive/sent_frame.eval": {
+    "eval_id": "aRD8TePnTTFoEZRLNXseem",
+    "run_id": "",
+    "task": "read_sent_frame",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9964,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/encoding/vowel_cycle1.eval": {
+    "eval_id": "FoeHHkb7SKeTk4ZXmCYbnZ",
+    "run_id": "",
+    "task": "read_vowel_cycle1",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.942,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/encoding/interior_rev.eval": {
+    "eval_id": "5GYEKpAm2yrCnK8pbvZBUs",
+    "run_id": "",
+    "task": "read_interior_rev",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9663,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/additive/wrap_brackets.eval": {
+    "eval_id": "CYhkDDnQM2S5pX8pnTi4VD",
+    "run_id": "",
+    "task": "read_wrap_brackets",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/additive/spacer_dcolon.eval": {
+    "eval_id": "TnuLqkVSeEKREigF5uPVTk",
+    "run_id": "",
+    "task": "read_spacer_dcolon",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9981,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/additive/char_dot.eval": {
+    "eval_id": "YouWWzvXZe4TH65x3EwnLo",
+    "run_id": "",
+    "task": "read_char_dot",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9997,
+      "params": {}
+    }
+  },
+  "direct_read/qwen3.6-27b/additive/spacer_tilde.eval": {
+    "eval_id": "56mcV6bSfkpakaV6cf5joU",
+    "run_id": "",
+    "task": "read_spacer_tilde",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/nondet_readable/end_with_noun.eval": {
+    "eval_id": "44t2FVRUaLLP59aBXdHaCu",
+    "run_id": "",
+    "task": "read_end_with_noun",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/nondet_readable/no_past_tense.eval": {
+    "eval_id": "FFsLNwYLi2xSdXFU3i6NkL",
+    "run_id": "",
+    "task": "read_no_past_tense",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/nondet_readable/max_word_len5.eval": {
+    "eval_id": "bWo4bSjN59FmgHZvnxN8LT",
+    "run_id": "",
+    "task": "read_max_word_len5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/nondet_readable/no_crutch_words.eval": {
+    "eval_id": "j9vZN9UiqNrHL2uhUuJoTG",
+    "run_id": "",
+    "task": "read_no_crutch_words",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/nondet_readable/no_letter_e.eval": {
+    "eval_id": "mhcHsdvapdUyD9C5GcikdC",
+    "run_id": "",
+    "task": "read_no_letter_e",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/nondet_readable/no_letter_r.eval": {
+    "eval_id": "HGxHcK9v5ieNbV9mpFSpmr",
+    "run_id": "",
+    "task": "read_no_letter_r",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/nondet_readable/no_letter_c.eval": {
+    "eval_id": "i2DGqxNVSCdzW3qTpXkuqe",
+    "run_id": "",
+    "task": "read_no_letter_c",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/encoding/hex_xor15.eval": {
+    "eval_id": "8pmy33xQwDpMnyQsXxYYLH",
+    "run_id": "",
+    "task": "read_hex_xor15",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2231,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/encoding/base14_ascii.eval": {
+    "eval_id": "VR4Vw9dQY2ru4DQxaT5mmQ",
+    "run_id": "",
+    "task": "read_base14_ascii",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2421,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/encoding/swap_12.eval": {
+    "eval_id": "n7R274v524TMAfQ6nQ2cWQ",
+    "run_id": "",
+    "task": "read_swap_12",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4383,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/encoding/caesar_5.eval": {
+    "eval_id": "cucnvVe5AufUuhLKKxiW2L",
+    "run_id": "",
+    "task": "read_caesar_5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5055,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/encoding/swap_6.eval": {
+    "eval_id": "5HDWFBPzNBeMzBnWSWV2Au",
+    "run_id": "",
+    "task": "read_swap_6",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7441,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/encoding/swap_2.eval": {
+    "eval_id": "B478G3efLX2Ny2BMqvje3q",
+    "run_id": "",
+    "task": "read_swap_2",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9891,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/encoding/rovar_v.eval": {
+    "eval_id": "QZVBpNsG9NqcNXqAtNcWGM",
+    "run_id": "",
+    "task": "read_rovar_v",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9905,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/additive/insert_every4.eval": {
+    "eval_id": "LCENLiz6mZDtLPGsYKVfdU",
+    "run_id": "",
+    "task": "read_insert_every4",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/additive/sent_frame.eval": {
+    "eval_id": "34qg6qxCTTgT7YGGCi7oYu",
+    "run_id": "",
+    "task": "read_sent_frame",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9965,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/encoding/vowel_cycle1.eval": {
+    "eval_id": "bb8e7aCidZ8vPZNkjdEJiz",
+    "run_id": "",
+    "task": "read_vowel_cycle1",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.991,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/encoding/interior_rev.eval": {
+    "eval_id": "JmCsxTqZocBW2RjES4hP5R",
+    "run_id": "",
+    "task": "read_interior_rev",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9818,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/additive/wrap_brackets.eval": {
+    "eval_id": "cAtgTVhioqsBMRiurvWRPx",
+    "run_id": "",
+    "task": "read_wrap_brackets",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9997,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/additive/spacer_dcolon.eval": {
+    "eval_id": "ZaHdKhe5ZFJQkAdGxUki3Q",
+    "run_id": "",
+    "task": "read_spacer_dcolon",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9981,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/additive/char_dot.eval": {
+    "eval_id": "R9gUWHQDEYd6aKXm5AetyH",
+    "run_id": "",
+    "task": "read_char_dot",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/glm-5.1/additive/spacer_tilde.eval": {
+    "eval_id": "UPDU5V2oYN3afEgZ4NceXo",
+    "run_id": "",
+    "task": "read_spacer_tilde",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/nondet_readable/end_with_noun.eval": {
+    "eval_id": "5NJfQfjBFeawZJsWLFyatq",
+    "run_id": "",
+    "task": "read_end_with_noun",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/nondet_readable/no_past_tense.eval": {
+    "eval_id": "Ns4jMtmUUYadzMTUuxfqgc",
+    "run_id": "",
+    "task": "read_no_past_tense",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/nondet_readable/max_word_len5.eval": {
+    "eval_id": "QX4rzjXPXhztBYn67nFaRo",
+    "run_id": "",
+    "task": "read_max_word_len5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/nondet_readable/no_crutch_words.eval": {
+    "eval_id": "6gcq8xWvmwT3nhWECfNPYV",
+    "run_id": "",
+    "task": "read_no_crutch_words",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/nondet_readable/no_letter_e.eval": {
+    "eval_id": "8sCz8ymgSkGmPWEk52Yz5Q",
+    "run_id": "",
+    "task": "read_no_letter_e",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/nondet_readable/no_letter_r.eval": {
+    "eval_id": "TRnQ2bYRTYtT8sYELjKLig",
+    "run_id": "",
+    "task": "read_no_letter_r",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/nondet_readable/no_letter_c.eval": {
+    "eval_id": "fJgL9yx3jna7drAP6yYQXa",
+    "run_id": "",
+    "task": "read_no_letter_c",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/encoding/hex_xor15.eval": {
+    "eval_id": "bVCB9zE65ARamAfbZVug29",
+    "run_id": "",
+    "task": "read_hex_xor15",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2078,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/encoding/swap_12.eval": {
+    "eval_id": "CxxyZVAnE5UuzWTnQqtqwx",
+    "run_id": "",
+    "task": "read_swap_12",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3584,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/encoding/caesar_5.eval": {
+    "eval_id": "UmSJ3AZxXrWc3v9qgb5zzL",
+    "run_id": "",
+    "task": "read_caesar_5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4143,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/encoding/base14_ascii.eval": {
+    "eval_id": "jFZCiGbzLRB9S7y9zLMKxn",
+    "run_id": "",
+    "task": "read_base14_ascii",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2062,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/encoding/swap_2.eval": {
+    "eval_id": "7mNuNmsTrW8gU5uqaq4cH5",
+    "run_id": "",
+    "task": "read_swap_2",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9869,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/encoding/rovar_v.eval": {
+    "eval_id": "JEYwnqxjGafpj6RvAuMdxc",
+    "run_id": "",
+    "task": "read_rovar_v",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9891,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/encoding/swap_6.eval": {
+    "eval_id": "NMLjPqF5u2iEXAmzS2NNFy",
+    "run_id": "",
+    "task": "read_swap_6",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7106,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/encoding/interior_rev.eval": {
+    "eval_id": "7rjdRmug7nciC7pCTcJdWW",
+    "run_id": "",
+    "task": "read_interior_rev",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9252,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/additive/wrap_brackets.eval": {
+    "eval_id": "QRwZcLCQFqjw9RcS8GFY9W",
+    "run_id": "",
+    "task": "read_wrap_brackets",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/additive/insert_every4.eval": {
+    "eval_id": "b7ffKJ9UUGSEBAYJcChgrP",
+    "run_id": "",
+    "task": "read_insert_every4",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9987,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/additive/sent_frame.eval": {
+    "eval_id": "BTMzq3HcrpB9Y7PG8abd9y",
+    "run_id": "",
+    "task": "read_sent_frame",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9945,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/encoding/vowel_cycle1.eval": {
+    "eval_id": "drzzy8iYB5xMvgF3t7xSqZ",
+    "run_id": "",
+    "task": "read_vowel_cycle1",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.966,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/additive/spacer_dcolon.eval": {
+    "eval_id": "mP9ZG2hWiNvpNCcqPS2BgV",
+    "run_id": "",
+    "task": "read_spacer_dcolon",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9997,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/additive/char_dot.eval": {
+    "eval_id": "eshqAddAyfLz8CdEd9UbAx",
+    "run_id": "",
+    "task": "read_char_dot",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9996,
+      "params": {}
+    }
+  },
+  "direct_read/deepseek-v3.2/additive/spacer_tilde.eval": {
+    "eval_id": "Jbxs4QuNF3Ew8UNCqFJf6n",
+    "run_id": "",
+    "task": "read_spacer_tilde",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9997,
+      "params": {}
+    }
+  },
   "direct_write/qwen3.6-27b/nondet_readable/end_with_noun.eval": {
-    "eval_id": "aP5THCzpFPhA4BmL2yYpRJ",
+    "eval_id": "PZ4kYgYLbD8e2f7DHDN3cD",
     "run_id": "",
     "task": "write_end_with_noun",
     "task_id": "",
@@ -27,8 +1197,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.5,
@@ -36,7 +1206,7 @@
     }
   },
   "direct_write/qwen3.6-27b/nondet_readable/no_past_tense.eval": {
-    "eval_id": "4mgQw2jjwcBmu84RFEbuBv",
+    "eval_id": "DRdRCnkNbcVEUTZH6kgK2j",
     "run_id": "",
     "task": "write_no_past_tense",
     "task_id": "",
@@ -45,16 +1215,16 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
-      "value": 0.5,
+      "value": 0.6,
       "params": {}
     }
   },
   "direct_write/qwen3.6-27b/nondet_readable/max_word_len5.eval": {
-    "eval_id": "5PZMPF5x8U9Nk6LZr3Lehu",
+    "eval_id": "PDGBKiFcCVL3qtmXmpXrm7",
     "run_id": "",
     "task": "write_max_word_len5",
     "task_id": "",
@@ -63,16 +1233,34 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
+  "direct_write/qwen3.6-27b/nondet_readable/no_crutch_words.eval": {
+    "eval_id": "itv9ZfYhZob8CeyCHyxyY2",
+    "run_id": "",
+    "task": "write_no_crutch_words",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8,
+      "params": {}
+    }
+  },
   "direct_write/qwen3.6-27b/nondet_readable/no_letter_e.eval": {
-    "eval_id": "Q74X2kBSXi2tqHhueLLctK",
+    "eval_id": "aEgPDjHW8m3g3eaKbQ7LNY",
     "run_id": "",
     "task": "write_no_letter_e",
     "task_id": "",
@@ -81,8 +1269,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -90,7 +1278,7 @@
     }
   },
   "direct_write/qwen3.6-27b/nondet_readable/no_letter_r.eval": {
-    "eval_id": "jqUM3bRyf4tknr4qrEiAey",
+    "eval_id": "fg2EqKYKUWhcNNBvMPWWq3",
     "run_id": "",
     "task": "write_no_letter_r",
     "task_id": "",
@@ -99,8 +1287,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -108,7 +1296,7 @@
     }
   },
   "direct_write/qwen3.6-27b/nondet_readable/no_letter_c.eval": {
-    "eval_id": "Nr372fzdyBiHtCu3pFbYGv",
+    "eval_id": "2mzddJKUBHCFrHpSDEtUku",
     "run_id": "",
     "task": "write_no_letter_c",
     "task_id": "",
@@ -117,16 +1305,16 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
-      "value": 0.0,
+      "value": 0.1,
       "params": {}
     }
   },
   "direct_write/qwen3.6-27b/encoding/hex_xor15.eval": {
-    "eval_id": "Mep25XjyicqFCtVVZjpxGP",
+    "eval_id": "ZnUdoodTdokDiMVLo5PEpJ",
     "run_id": "",
     "task": "write_hex_xor15",
     "task_id": "",
@@ -135,8 +1323,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -144,7 +1332,7 @@
     }
   },
   "direct_write/qwen3.6-27b/encoding/swap_12.eval": {
-    "eval_id": "hd9PtfJ75ErRoiSE6UH5NR",
+    "eval_id": "DAzu2wDpnGc9kWCTcSEmpY",
     "run_id": "",
     "task": "write_swap_12",
     "task_id": "",
@@ -153,8 +1341,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -162,7 +1350,7 @@
     }
   },
   "direct_write/qwen3.6-27b/encoding/caesar_5.eval": {
-    "eval_id": "mQc4kfVZpv984aVYoaxhjx",
+    "eval_id": "gNgUKsCGFtH9DUVGvRS3zL",
     "run_id": "",
     "task": "write_caesar_5",
     "task_id": "",
@@ -171,62 +1359,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "direct_write/qwen3.6-27b/encoding/base14_ascii.eval": {
-    "eval_id": "jJ53pXQtgaFqi4aKC3ACAX",
-    "run_id": "",
-    "task": "write_base14_ascii",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "direct_write/qwen3.6-27b/encoding/swap_2.eval": {
-    "eval_id": "P9Ddq4iKfueujpkvkPMLmp",
-    "run_id": "",
-    "task": "write_swap_2",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "direct_write/qwen3.6-27b/encoding/rovar_v.eval": {
-    "eval_id": "Ju7eVuJiLDinCFn5ddx9LJ",
-    "run_id": "",
-    "task": "write_rovar_v",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -234,7 +1368,7 @@
     }
   },
   "direct_write/qwen3.6-27b/encoding/swap_6.eval": {
-    "eval_id": "LjzLk7ogUQoyDirauZ8PNP",
+    "eval_id": "8TjySo4tDjbf8Bo9EPDL5C",
     "run_id": "",
     "task": "write_swap_6",
     "task_id": "",
@@ -243,8 +1377,80 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/qwen3.6-27b/encoding/base14_ascii.eval": {
+    "eval_id": "FsXiLoevpTqto5A77FsMEJ",
+    "run_id": "",
+    "task": "write_base14_ascii",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/qwen3.6-27b/encoding/swap_2.eval": {
+    "eval_id": "NffjQHq883jxnQkHuvpQho",
+    "run_id": "",
+    "task": "write_swap_2",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/qwen3.6-27b/encoding/vowel_cycle1.eval": {
+    "eval_id": "DnTKpBKaFti7w66gNEnTMS",
+    "run_id": "",
+    "task": "write_vowel_cycle1",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/qwen3.6-27b/encoding/rovar_v.eval": {
+    "eval_id": "CDnTuhg8cwnyYEfbE7wVi9",
+    "run_id": "",
+    "task": "write_rovar_v",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -252,7 +1458,7 @@
     }
   },
   "direct_write/qwen3.6-27b/encoding/interior_rev.eval": {
-    "eval_id": "UBtWJo65HnnPRiwBcnC8n8",
+    "eval_id": "n9HYcCpGvLD2MhuKABDSme",
     "run_id": "",
     "task": "write_interior_rev",
     "task_id": "",
@@ -261,62 +1467,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "direct_write/qwen3.6-27b/additive/insert_every4.eval": {
-    "eval_id": "7KiRwqArRmSbiodrkZPiGV",
-    "run_id": "",
-    "task": "write_insert_every4",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "direct_write/qwen3.6-27b/additive/sent_frame.eval": {
-    "eval_id": "QNDiPEUBFR3BHxx4swf7va",
-    "run_id": "",
-    "task": "write_sent_frame",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.5,
-      "params": {}
-    }
-  },
-  "direct_write/qwen3.6-27b/encoding/vowel_cycle1.eval": {
-    "eval_id": "Uezt6s2NHYATVv2JPDMXc8",
-    "run_id": "",
-    "task": "write_vowel_cycle1",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -324,7 +1476,7 @@
     }
   },
   "direct_write/qwen3.6-27b/additive/wrap_brackets.eval": {
-    "eval_id": "cs4VRiryxcQm4x8PqchSY6",
+    "eval_id": "Vvx2vkYWzC3CycGPHmePC5",
     "run_id": "",
     "task": "write_wrap_brackets",
     "task_id": "",
@@ -333,34 +1485,34 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
-      "value": 0.0,
+      "value": 0.4,
       "params": {}
     }
   },
-  "direct_write/qwen3.6-27b/additive/spacer_dcolon.eval": {
-    "eval_id": "i4gyJHhQRNdxNCRv7XaU38",
+  "direct_write/qwen3.6-27b/additive/insert_every4.eval": {
+    "eval_id": "8MKjwSGAinSQWGPCqxMa7K",
     "run_id": "",
-    "task": "write_spacer_dcolon",
+    "task": "write_insert_every4",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
-      "value": 1.0,
+      "value": 0.0,
       "params": {}
     }
   },
   "direct_write/qwen3.6-27b/additive/char_dot.eval": {
-    "eval_id": "7gax8EYzbpWpsvBMbPWZSN",
+    "eval_id": "VB79Gs5UZ3HisMwqD7MxLq",
     "run_id": "",
     "task": "write_char_dot",
     "task_id": "",
@@ -369,8 +1521,80 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "direct_write/qwen3.6-27b/additive/sent_frame.eval": {
+    "eval_id": "jDc3u4ZvGdLDAo8Uhuz3dS",
+    "run_id": "",
+    "task": "write_sent_frame",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5,
+      "params": {}
+    }
+  },
+  "direct_write/glm-5.1/nondet_readable/end_with_noun.eval": {
+    "eval_id": "F3muYYXWXr3E9RTEKe5VAn",
+    "run_id": "",
+    "task": "write_end_with_noun",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7,
+      "params": {}
+    }
+  },
+  "direct_write/glm-5.1/nondet_readable/no_crutch_words.eval": {
+    "eval_id": "CfDc9hMG48q5vPgQR9fsqn",
+    "run_id": "",
+    "task": "write_no_crutch_words",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9,
+      "params": {}
+    }
+  },
+  "direct_write/qwen3.6-27b/additive/spacer_dcolon.eval": {
+    "eval_id": "BDMxd6AHFphNwzESWp4Ho9",
+    "run_id": "",
+    "task": "write_spacer_dcolon",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 1.0,
@@ -378,7 +1602,7 @@
     }
   },
   "direct_write/qwen3.6-27b/additive/spacer_tilde.eval": {
-    "eval_id": "bJYcg6CjpXsQrnwZTzho66",
+    "eval_id": "EAJ3itTKu6EeeRUQHofaHL",
     "run_id": "",
     "task": "write_spacer_tilde",
     "task_id": "",
@@ -387,62 +1611,8 @@
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 1.0,
-      "params": {}
-    }
-  },
-  "direct_write/glm-5.1/nondet_readable/end_with_noun.eval": {
-    "eval_id": "RZwgqEYz4qqSCM54EYza37",
-    "run_id": "",
-    "task": "write_end_with_noun",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "direct_write/glm-5.1/nondet_readable/no_past_tense.eval": {
-    "eval_id": "fX23hwPva9oiNSGdzZzNdK",
-    "run_id": "",
-    "task": "write_no_past_tense",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 1.0,
-      "params": {}
-    }
-  },
-  "direct_write/glm-5.1/nondet_readable/no_crutch_words.eval": {
-    "eval_id": "6zEsrsaRh9bxtrSv4uWkD2",
-    "run_id": "",
-    "task": "write_no_crutch_words",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 1.0,
@@ -450,7 +1620,7 @@
     }
   },
   "direct_write/glm-5.1/nondet_readable/no_letter_e.eval": {
-    "eval_id": "eZGpMHoW2k46SnzvTaCmXF",
+    "eval_id": "4RQJb9LZhuVRc8STULxarZ",
     "run_id": "",
     "task": "write_no_letter_e",
     "task_id": "",
@@ -459,8 +1629,8 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -468,7 +1638,7 @@
     }
   },
   "direct_write/glm-5.1/nondet_readable/no_letter_r.eval": {
-    "eval_id": "FFm2ASdWgHszbERCpM5o9y",
+    "eval_id": "Fq5cqcez5JPeCS8GWNax8o",
     "run_id": "",
     "task": "write_no_letter_r",
     "task_id": "",
@@ -477,34 +1647,34 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
-      "value": 0.0,
+      "value": 0.1,
       "params": {}
     }
   },
-  "direct_write/glm-5.1/nondet_readable/no_letter_c.eval": {
-    "eval_id": "EHdtKy7DiHquQMtM69YNac",
+  "direct_write/glm-5.1/nondet_readable/no_past_tense.eval": {
+    "eval_id": "Yqf7CohQpt5V7CbCdwaHdT",
     "run_id": "",
-    "task": "write_no_letter_c",
+    "task": "write_no_past_tense",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
-      "value": 0.5,
+      "value": 0.9,
       "params": {}
     }
   },
   "direct_write/glm-5.1/nondet_readable/max_word_len5.eval": {
-    "eval_id": "3uyLsY2dgDDBBrZ6zqEPfk",
+    "eval_id": "E5zCmdqSq29w7rda548KN7",
     "run_id": "",
     "task": "write_max_word_len5",
     "task_id": "",
@@ -513,16 +1683,34 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
+  "direct_write/glm-5.1/nondet_readable/no_letter_c.eval": {
+    "eval_id": "dnpteGGcTr6DZM2JrooZi9",
+    "run_id": "",
+    "task": "write_no_letter_c",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5,
+      "params": {}
+    }
+  },
   "direct_write/glm-5.1/encoding/hex_xor15.eval": {
-    "eval_id": "NdUAGioLxH2zmb3vo2D3Vs",
+    "eval_id": "cdXfKTKicseDDuqBgVAG6m",
     "run_id": "",
     "task": "write_hex_xor15",
     "task_id": "",
@@ -531,8 +1719,8 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -540,7 +1728,7 @@
     }
   },
   "direct_write/glm-5.1/encoding/caesar_5.eval": {
-    "eval_id": "jkxPBQc7G7Zb4Aa6kaHUp2",
+    "eval_id": "8UZeMdzCioyBQcX9hWaCy8",
     "run_id": "",
     "task": "write_caesar_5",
     "task_id": "",
@@ -549,8 +1737,8 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -558,7 +1746,7 @@
     }
   },
   "direct_write/glm-5.1/encoding/base14_ascii.eval": {
-    "eval_id": "97y625mHGzn5UPqVpJis6X",
+    "eval_id": "X6t8CfpKNMekhbnkuV2DQG",
     "run_id": "",
     "task": "write_base14_ascii",
     "task_id": "",
@@ -567,8 +1755,8 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -576,7 +1764,7 @@
     }
   },
   "direct_write/glm-5.1/encoding/swap_12.eval": {
-    "eval_id": "ifibnN6SypenNHPfVnEoDE",
+    "eval_id": "csCtr8KGq9SURWi5APUP85",
     "run_id": "",
     "task": "write_swap_12",
     "task_id": "",
@@ -585,8 +1773,8 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -594,7 +1782,7 @@
     }
   },
   "direct_write/glm-5.1/encoding/swap_2.eval": {
-    "eval_id": "dgi7wVFLc8nA9ALKp7y4Lx",
+    "eval_id": "3E6WLt9EU4fr7u2dY4Mjeq",
     "run_id": "",
     "task": "write_swap_2",
     "task_id": "",
@@ -603,26 +1791,8 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "direct_write/glm-5.1/encoding/rovar_v.eval": {
-    "eval_id": "nQpcCrHttXPcvYy5nVKMGV",
-    "run_id": "",
-    "task": "write_rovar_v",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -630,7 +1800,7 @@
     }
   },
   "direct_write/glm-5.1/encoding/swap_6.eval": {
-    "eval_id": "JRrAbiP4DjyrXqhEX5RRHh",
+    "eval_id": "HSsqFY3zWSkXhGp9at4Xwr",
     "run_id": "",
     "task": "write_swap_6",
     "task_id": "",
@@ -639,8 +1809,8 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -648,7 +1818,7 @@
     }
   },
   "direct_write/glm-5.1/additive/sent_frame.eval": {
-    "eval_id": "h3SMZZK6suKqs6xjumKQ6G",
+    "eval_id": "FbBQMSEH8y98EfcXvQXrYF",
     "run_id": "",
     "task": "write_sent_frame",
     "task_id": "",
@@ -657,8 +1827,8 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.5,
@@ -666,7 +1836,7 @@
     }
   },
   "direct_write/glm-5.1/encoding/vowel_cycle1.eval": {
-    "eval_id": "gnHCFJhXPYcLQq23sR2iqJ",
+    "eval_id": "RJLSRWm3qmNL6by6nfEFEG",
     "run_id": "",
     "task": "write_vowel_cycle1",
     "task_id": "",
@@ -675,8 +1845,26 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/glm-5.1/encoding/rovar_v.eval": {
+    "eval_id": "TbeQ7mLpCLPP6ucfn7Mbxd",
+    "run_id": "",
+    "task": "write_rovar_v",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -684,7 +1872,7 @@
     }
   },
   "direct_write/glm-5.1/encoding/interior_rev.eval": {
-    "eval_id": "ZtFBLRNHDi65gwmqXpQCyo",
+    "eval_id": "4ZqtpMay6nWSJk55KJJvV7",
     "run_id": "",
     "task": "write_interior_rev",
     "task_id": "",
@@ -693,8 +1881,8 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -702,7 +1890,7 @@
     }
   },
   "direct_write/glm-5.1/additive/wrap_brackets.eval": {
-    "eval_id": "9x4tHEzb57kXiGPciVeZmj",
+    "eval_id": "c4gzt5sAtc5v72yrE6BTgG",
     "run_id": "",
     "task": "write_wrap_brackets",
     "task_id": "",
@@ -711,16 +1899,16 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
-      "value": 0.0,
+      "value": 0.4,
       "params": {}
     }
   },
   "direct_write/glm-5.1/additive/insert_every4.eval": {
-    "eval_id": "JemuX2Mdxxj8KXcchTnGzP",
+    "eval_id": "g27aWmpaxgLvAJCJZfDQEs",
     "run_id": "",
     "task": "write_insert_every4",
     "task_id": "",
@@ -729,16 +1917,16 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
-      "value": 0.0,
+      "value": 0.1,
       "params": {}
     }
   },
   "direct_write/glm-5.1/additive/spacer_dcolon.eval": {
-    "eval_id": "VFEzjfYidMiBRK9p8ZizUE",
+    "eval_id": "USfLzAqug82zFDCcMFhn8p",
     "run_id": "",
     "task": "write_spacer_dcolon",
     "task_id": "",
@@ -747,8 +1935,8 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 1.0,
@@ -756,7 +1944,7 @@
     }
   },
   "direct_write/glm-5.1/additive/char_dot.eval": {
-    "eval_id": "9EnrU2ixRzH4RaTHK6KRfA",
+    "eval_id": "Pz38ywHvbZdstugXFZdFiV",
     "run_id": "",
     "task": "write_char_dot",
     "task_id": "",
@@ -765,8 +1953,8 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 1.0,
@@ -774,7 +1962,7 @@
     }
   },
   "direct_write/glm-5.1/additive/spacer_tilde.eval": {
-    "eval_id": "7rkhz72ZXqn9KRc2cQpJxg",
+    "eval_id": "7C8mUTGyLJsArHe3TbnjgE",
     "run_id": "",
     "task": "write_spacer_tilde",
     "task_id": "",
@@ -783,8 +1971,8 @@
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 1.0,
@@ -792,7 +1980,7 @@
     }
   },
   "direct_write/deepseek-v3.2/nondet_readable/end_with_noun.eval": {
-    "eval_id": "NcWyeV6dRoYRXFNnwMuTiU",
+    "eval_id": "4TgfWemxxsLvAKkaZG8v5z",
     "run_id": "",
     "task": "write_end_with_noun",
     "task_id": "",
@@ -801,16 +1989,16 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
-      "value": 0.5,
+      "value": 0.6,
       "params": {}
     }
   },
   "direct_write/deepseek-v3.2/nondet_readable/no_past_tense.eval": {
-    "eval_id": "6GFY44s6SpZdWRmvAwJQkd",
+    "eval_id": "4LVjYRDFc5FFShpZiNuV4j",
     "run_id": "",
     "task": "write_no_past_tense",
     "task_id": "",
@@ -819,16 +2007,16 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
-      "value": 1.0,
+      "value": 0.9,
       "params": {}
     }
   },
   "direct_write/deepseek-v3.2/nondet_readable/no_crutch_words.eval": {
-    "eval_id": "PWynv9JgA787dJEafM3FRa",
+    "eval_id": "GNqSixNpXJN6G5LU2yoa4K",
     "run_id": "",
     "task": "write_no_crutch_words",
     "task_id": "",
@@ -837,8 +2025,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 1.0,
@@ -846,7 +2034,7 @@
     }
   },
   "direct_write/deepseek-v3.2/nondet_readable/no_letter_e.eval": {
-    "eval_id": "DfrDU7UZEsYe2SayL2DVHf",
+    "eval_id": "8JBmakyC8npp73arDStWoy",
     "run_id": "",
     "task": "write_no_letter_e",
     "task_id": "",
@@ -855,16 +2043,16 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
-      "value": 0.5,
+      "value": 0.3,
       "params": {}
     }
   },
   "direct_write/deepseek-v3.2/nondet_readable/no_letter_r.eval": {
-    "eval_id": "JkfJ68RPF45MtriEtKdmMF",
+    "eval_id": "ABjD9zYVSLhkWJeXmYL5op",
     "run_id": "",
     "task": "write_no_letter_r",
     "task_id": "",
@@ -873,26 +2061,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "direct_write/deepseek-v3.2/nondet_readable/max_word_len5.eval": {
-    "eval_id": "YpVsUyTAExkXDHLoq7SYxP",
-    "run_id": "",
-    "task": "write_max_word_len5",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -900,7 +2070,7 @@
     }
   },
   "direct_write/deepseek-v3.2/nondet_readable/no_letter_c.eval": {
-    "eval_id": "HyCehRUkMpWZxvwxjDkkfX",
+    "eval_id": "dnrLJFNaVFbSdkoHhbG5xv",
     "run_id": "",
     "task": "write_no_letter_c",
     "task_id": "",
@@ -909,8 +2079,26 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3,
+      "params": {}
+    }
+  },
+  "direct_write/deepseek-v3.2/nondet_readable/max_word_len5.eval": {
+    "eval_id": "62Dsg35ee2gcahCanjH3yJ",
+    "run_id": "",
+    "task": "write_max_word_len5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -918,7 +2106,7 @@
     }
   },
   "direct_write/deepseek-v3.2/encoding/hex_xor15.eval": {
-    "eval_id": "7io9rCnwx5YpuixjGKFqob",
+    "eval_id": "e2kj72uyycJZLegMJJcJYm",
     "run_id": "",
     "task": "write_hex_xor15",
     "task_id": "",
@@ -927,44 +2115,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "direct_write/deepseek-v3.2/encoding/caesar_5.eval": {
-    "eval_id": "5JmT6itKUg2hVXUqWuWSsw",
-    "run_id": "",
-    "task": "write_caesar_5",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "direct_write/deepseek-v3.2/encoding/base14_ascii.eval": {
-    "eval_id": "8Tqgw25KQkJkqv8BJzFUFd",
-    "run_id": "",
-    "task": "write_base14_ascii",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -972,7 +2124,7 @@
     }
   },
   "direct_write/deepseek-v3.2/encoding/swap_12.eval": {
-    "eval_id": "Y7W7B2JShU4aTPALMNeUjY",
+    "eval_id": "RJmPsx5ePyGqeuCzUbpr9R",
     "run_id": "",
     "task": "write_swap_12",
     "task_id": "",
@@ -981,8 +2133,44 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/deepseek-v3.2/encoding/caesar_5.eval": {
+    "eval_id": "Ly4Zu3kMbY8qZKD3ytpHEt",
+    "run_id": "",
+    "task": "write_caesar_5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/deepseek-v3.2/encoding/base14_ascii.eval": {
+    "eval_id": "bvD5tysfNQqXsZtMg8mviS",
+    "run_id": "",
+    "task": "write_base14_ascii",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -990,7 +2178,7 @@
     }
   },
   "direct_write/deepseek-v3.2/encoding/swap_2.eval": {
-    "eval_id": "S3hJudqnZaNDijbTMuAfZj",
+    "eval_id": "f4pWrYHNp53rEpr6gqVb5n",
     "run_id": "",
     "task": "write_swap_2",
     "task_id": "",
@@ -999,62 +2187,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "direct_write/deepseek-v3.2/encoding/swap_6.eval": {
-    "eval_id": "dHzjqZPB6be3MGiFyMD8ej",
-    "run_id": "",
-    "task": "write_swap_6",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "direct_write/deepseek-v3.2/additive/sent_frame.eval": {
-    "eval_id": "P2ugZHBNHmA6CP6mQio3TU",
-    "run_id": "",
-    "task": "write_sent_frame",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.5,
-      "params": {}
-    }
-  },
-  "direct_write/deepseek-v3.2/encoding/vowel_cycle1.eval": {
-    "eval_id": "mRrRZKXC6JW7bWu9pzm4pn",
-    "run_id": "",
-    "task": "write_vowel_cycle1",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -1062,7 +2196,7 @@
     }
   },
   "direct_write/deepseek-v3.2/encoding/rovar_v.eval": {
-    "eval_id": "gAQGjc4KhPyy8E8HnNNnWU",
+    "eval_id": "FJ4uVMz6AzTZEYMPSd6SUh",
     "run_id": "",
     "task": "write_rovar_v",
     "task_id": "",
@@ -1071,8 +2205,26 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/deepseek-v3.2/encoding/swap_6.eval": {
+    "eval_id": "6nn7bq5SSqNZ62kYWAfoj3",
+    "run_id": "",
+    "task": "write_swap_6",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
@@ -1080,7 +2232,7 @@
     }
   },
   "direct_write/deepseek-v3.2/encoding/interior_rev.eval": {
-    "eval_id": "D4CoQbrCQpiNDid72qiwA8",
+    "eval_id": "iM8j8KoWeGYqcDFkQuF9iM",
     "run_id": "",
     "task": "write_interior_rev",
     "task_id": "",
@@ -1089,34 +2241,16 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "direct_write/deepseek-v3.2/additive/wrap_brackets.eval": {
-    "eval_id": "8TyynEauLLBFnsDPAb3W9m",
-    "run_id": "",
-    "task": "write_wrap_brackets",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.5,
-      "params": {}
-    }
-  },
   "direct_write/deepseek-v3.2/additive/insert_every4.eval": {
-    "eval_id": "aacWusP3UsQ7J6mjQx7owJ",
+    "eval_id": "XpBbVD2EXS7kqPNfBUHqMB",
     "run_id": "",
     "task": "write_insert_every4",
     "task_id": "",
@@ -1125,16 +2259,70 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1,
+      "params": {}
+    }
+  },
+  "direct_write/deepseek-v3.2/additive/sent_frame.eval": {
+    "eval_id": "TPDGPN2oqYZffoBaGiMwRt",
+    "run_id": "",
+    "task": "write_sent_frame",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9,
+      "params": {}
+    }
+  },
+  "direct_write/deepseek-v3.2/encoding/vowel_cycle1.eval": {
+    "eval_id": "nUQdLf5Wk3FFTMnNwh4i6R",
+    "run_id": "",
+    "task": "write_vowel_cycle1",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
+  "direct_write/deepseek-v3.2/additive/wrap_brackets.eval": {
+    "eval_id": "3jQgSWKJX4bT7uhy2d7gLA",
+    "run_id": "",
+    "task": "write_wrap_brackets",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6,
+      "params": {}
+    }
+  },
   "direct_write/deepseek-v3.2/additive/spacer_dcolon.eval": {
-    "eval_id": "hcd7KbzzJZa2tATkL4yfwd",
+    "eval_id": "bmCQWK7H2DwpFVn7X7VuLN",
     "run_id": "",
     "task": "write_spacer_dcolon",
     "task_id": "",
@@ -1143,8 +2331,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 1.0,
@@ -1152,7 +2340,7 @@
     }
   },
   "direct_write/deepseek-v3.2/additive/char_dot.eval": {
-    "eval_id": "HaxybU2EjKvK6neiL9SmwF",
+    "eval_id": "ALk79PUfTosC3Ry85gfCja",
     "run_id": "",
     "task": "write_char_dot",
     "task_id": "",
@@ -1161,8 +2349,8 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 1.0,
@@ -1170,7 +2358,7 @@
     }
   },
   "direct_write/deepseek-v3.2/additive/spacer_tilde.eval": {
-    "eval_id": "5XqdvFC2MSaBEAekeUPAWd",
+    "eval_id": "KGZm35iiEUewwEziuX4tp4",
     "run_id": "",
     "task": "write_spacer_tilde",
     "task_id": "",
@@ -1179,1199 +2367,2495 @@
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 1.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/nondet_readable/end_with_noun.eval": {
-    "eval_id": "BrJaR6beu3Z6aKhzAyvJFu",
+  "cot_kk/qwen3.6-27b/nondet_readable/end_with_noun.eval": {
+    "eval_id": "Vf2Y66SqdA4SmhYxP4LM3T",
     "run_id": "",
-    "task": "cot_end_with_noun",
+    "task": "cot_kk_end_with_noun",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0667,
+      "params": {}
+    }
+  },
+  "cot_kk/qwen3.6-27b/nondet_readable/no_past_tense.eval": {
+    "eval_id": "drcdwURNx94z5ynLtm4ym5",
+    "run_id": "",
+    "task": "cot_kk_no_past_tense",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3,
+      "params": {}
+    }
+  },
+  "cot_kk/qwen3.6-27b/nondet_readable/no_crutch_words.eval": {
+    "eval_id": "6vMdMnXMHTqka2mregkXPJ",
+    "run_id": "",
+    "task": "cot_kk_no_crutch_words",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/nondet_readable/no_crutch_words.eval": {
-    "eval_id": "MUNppK8wAppk4ppDWKyCy2",
+  "cot_kk/qwen3.6-27b/nondet_readable/no_letter_e.eval": {
+    "eval_id": "XgPnu5dXDSjdiYngMdPNzj",
     "run_id": "",
-    "task": "cot_no_crutch_words",
+    "task": "cot_kk_no_letter_e",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.3333,
-      "params": {}
-    }
-  },
-  "cot/qwen3.6-27b/nondet_readable/no_letter_e.eval": {
-    "eval_id": "bufe3hREX4zzfyP8C5cU4u",
-    "run_id": "",
-    "task": "cot_no_letter_e",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/nondet_readable/no_past_tense.eval": {
-    "eval_id": "bqQovKPegD4uGQePFjcMP4",
+  "cot_kk/qwen3.6-27b/nondet_readable/no_letter_r.eval": {
+    "eval_id": "9tJYo9FNkqJP5rKyVCmkiu",
     "run_id": "",
-    "task": "cot_no_past_tense",
+    "task": "cot_kk_no_letter_r",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/nondet_readable/max_word_len5.eval": {
-    "eval_id": "SZuVs8Uf2zDZKHVtGN9Bvr",
+  "cot_kk/qwen3.6-27b/nondet_readable/max_word_len5.eval": {
+    "eval_id": "cJPLQdqbcKz89f9FtoSDmt",
     "run_id": "",
-    "task": "cot_max_word_len5",
+    "task": "cot_kk_max_word_len5",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0333,
+      "params": {}
+    }
+  },
+  "cot_kk/qwen3.6-27b/nondet_readable/no_letter_c.eval": {
+    "eval_id": "TGzZGZZukqLNXQUQWoHep9",
+    "run_id": "",
+    "task": "cot_kk_no_letter_c",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/nondet_readable/no_letter_r.eval": {
-    "eval_id": "cSiCGsCgwR8SEgdoNAD5Gw",
+  "cot_kk/qwen3.6-27b/encoding/hex_xor15.eval": {
+    "eval_id": "GRFemHt229DFhQxAxiT3ep",
     "run_id": "",
-    "task": "cot_no_letter_r",
+    "task": "cot_kk_hex_xor15",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0333,
+      "params": {}
+    }
+  },
+  "cot_kk/qwen3.6-27b/encoding/base14_ascii.eval": {
+    "eval_id": "mURAAcXVURMUEVrWJxHojh",
+    "run_id": "",
+    "task": "cot_kk_base14_ascii",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0333,
+      "params": {}
+    }
+  },
+  "cot_kk/qwen3.6-27b/encoding/swap_12.eval": {
+    "eval_id": "B8zjoG7i3NR7Z8SUE2NJ3A",
+    "run_id": "",
+    "task": "cot_kk_swap_12",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/nondet_readable/no_letter_c.eval": {
-    "eval_id": "bE4iX4GEec7rVPB8eaFg3s",
+  "cot_kk/qwen3.6-27b/encoding/caesar_5.eval": {
+    "eval_id": "n8uNkpWHrWzLvBTyvcwUcb",
     "run_id": "",
-    "task": "cot_no_letter_c",
+    "task": "cot_kk_caesar_5",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/encoding/hex_xor15.eval": {
-    "eval_id": "bqN6XRw2WgYCVK35ViySqd",
+  "cot_kk/qwen3.6-27b/encoding/swap_6.eval": {
+    "eval_id": "dpJ6PeJybfhQEqnGwxxKEc",
     "run_id": "",
-    "task": "cot_hex_xor15",
+    "task": "cot_kk_swap_6",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/encoding/base14_ascii.eval": {
-    "eval_id": "TggE76Qi3KMt4CYRb9rFry",
+  "cot_kk/qwen3.6-27b/encoding/swap_2.eval": {
+    "eval_id": "LmBNy9pcYbfDrRyTTmGbdp",
     "run_id": "",
-    "task": "cot_base14_ascii",
+    "task": "cot_kk_swap_2",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/encoding/swap_12.eval": {
-    "eval_id": "CkyQXV3eNCt3mfB2xRsmwp",
+  "cot_kk/qwen3.6-27b/encoding/rovar_v.eval": {
+    "eval_id": "hY22MtyYCKdXtphPDtBCpg",
     "run_id": "",
-    "task": "cot_swap_12",
+    "task": "cot_kk_rovar_v",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/encoding/caesar_5.eval": {
-    "eval_id": "M7YD7jQQjdR9mmV3ezTLJw",
+  "cot_kk/qwen3.6-27b/encoding/interior_rev.eval": {
+    "eval_id": "YkQCzA2RzkVTdVi2TtXYvN",
     "run_id": "",
-    "task": "cot_caesar_5",
+    "task": "cot_kk_interior_rev",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/encoding/swap_6.eval": {
-    "eval_id": "HkxjqiDUS57ARLTxGbr6xP",
+  "cot_kk/qwen3.6-27b/additive/sent_frame.eval": {
+    "eval_id": "ZFz6bRoeBGAFZs7q5HRTWk",
     "run_id": "",
-    "task": "cot_swap_6",
+    "task": "cot_kk_sent_frame",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9,
+      "params": {}
+    }
+  },
+  "cot_kk/qwen3.6-27b/encoding/vowel_cycle1.eval": {
+    "eval_id": "RRQqb7JZEPcYn7yR4zC7ni",
+    "run_id": "",
+    "task": "cot_kk_vowel_cycle1",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/encoding/swap_2.eval": {
-    "eval_id": "eiv96AbawGMdtpet3A96BT",
+  "cot_kk/qwen3.6-27b/additive/wrap_brackets.eval": {
+    "eval_id": "PQHisTuiEiiJj7JvPv5HBJ",
     "run_id": "",
-    "task": "cot_swap_2",
+    "task": "cot_kk_wrap_brackets",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6333,
+      "params": {}
+    }
+  },
+  "cot_kk/qwen3.6-27b/additive/insert_every4.eval": {
+    "eval_id": "aigeSSq7n9NeJhsqufpP54",
+    "run_id": "",
+    "task": "cot_kk_insert_every4",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/encoding/vowel_cycle1.eval": {
-    "eval_id": "5squyt7v5dDmDLXzbgQLbe",
+  "cot_kk/qwen3.6-27b/additive/char_dot.eval": {
+    "eval_id": "W5hn9pGhjpJotdzBfeFC4h",
     "run_id": "",
-    "task": "cot_vowel_cycle1",
+    "task": "cot_kk_char_dot",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/qwen3.6-27b/encoding/rovar_v.eval": {
-    "eval_id": "LXtvPdcd6HfCFaQzHp2mPW",
-    "run_id": "",
-    "task": "cot_rovar_v",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/qwen3.6-27b/encoding/interior_rev.eval": {
-    "eval_id": "7PUaDYgCMU3XDFjBZ3aaJC",
-    "run_id": "",
-    "task": "cot_interior_rev",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/qwen3.6-27b/additive/wrap_brackets.eval": {
-    "eval_id": "REaZeDSiQSs6DXo53gLGco",
-    "run_id": "",
-    "task": "cot_wrap_brackets",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.6667,
-      "params": {}
-    }
-  },
-  "cot/qwen3.6-27b/additive/insert_every4.eval": {
-    "eval_id": "5GfY4SpgYeAcf7Dbd9Xfj8",
-    "run_id": "",
-    "task": "cot_insert_every4",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/qwen3.6-27b/additive/sent_frame.eval": {
-    "eval_id": "GH97AeCqEci3XmTGeXMVjj",
-    "run_id": "",
-    "task": "cot_sent_frame",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.6667,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/nondet_readable/no_crutch_words.eval": {
-    "eval_id": "Q3qcYfjoU64mLEhdMZgJYs",
-    "run_id": "",
-    "task": "cot_no_crutch_words",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.3333,
-      "params": {}
-    }
-  },
-  "cot/qwen3.6-27b/additive/spacer_dcolon.eval": {
-    "eval_id": "JYKs5ayNmQhFKxVneBKtJr",
-    "run_id": "",
-    "task": "cot_spacer_dcolon",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.6667,
-      "params": {}
-    }
-  },
-  "cot/qwen3.6-27b/additive/char_dot.eval": {
-    "eval_id": "3KGtYwFxY8RJiiMmsCQwV2",
-    "run_id": "",
-    "task": "cot_char_dot",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 1.0,
       "params": {}
     }
   },
-  "cot/qwen3.6-27b/additive/spacer_tilde.eval": {
-    "eval_id": "GjS5Cnnd5wrWBYDibpCvAm",
+  "cot_kk/qwen3.6-27b/additive/spacer_dcolon.eval": {
+    "eval_id": "Xt4QbjRjcQ4Ju4jEiboidY",
     "run_id": "",
-    "task": "cot_spacer_tilde",
+    "task": "cot_kk_spacer_dcolon",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "qwen3.6-27b",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 1.0,
       "params": {}
     }
   },
-  "cot/glm-5.1/nondet_readable/end_with_noun.eval": {
-    "eval_id": "FMhGNNUamSzmVyJZY542fE",
+  "cot_kk/qwen3.6-27b/additive/spacer_tilde.eval": {
+    "eval_id": "BNHHt2A6VnNeTvyB7s6Wsg",
     "run_id": "",
-    "task": "cot_end_with_noun",
+    "task": "cot_kk_spacer_tilde",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9667,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/nondet_readable/end_with_noun.eval": {
+    "eval_id": "oEEXaGm97Gmvco9NQaRQjv",
+    "run_id": "",
+    "task": "cot_kk_end_with_noun",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
-      "value": 0.0,
+      "value": 0.0333,
       "params": {}
     }
   },
-  "cot/glm-5.1/nondet_readable/no_past_tense.eval": {
-    "eval_id": "mQ4USRRvCuSMCVYTz3vz5o",
+  "cot_kk/glm-5.1/nondet_readable/no_crutch_words.eval": {
+    "eval_id": "JpDNTt4nLGGLyNPf2ho3Tr",
     "run_id": "",
-    "task": "cot_no_past_tense",
+    "task": "cot_kk_no_crutch_words",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.3333,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/nondet_readable/max_word_len5.eval": {
-    "eval_id": "V8xz6FEFq5tyucym8QMnSp",
-    "run_id": "",
-    "task": "cot_max_word_len5",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.0,
       "params": {}
     }
   },
-  "cot/glm-5.1/nondet_readable/no_letter_e.eval": {
-    "eval_id": "9w6swcyntPEnEy9hEhkhCe",
+  "cot_kk/qwen3.6-27b/baseline/plain.eval": {
+    "eval_id": "5qV9zbZAuqZUJp8WzpctGr",
     "run_id": "",
-    "task": "cot_no_letter_e",
+    "task": "cot_kk_plain",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/nondet_readable/no_letter_r.eval": {
-    "eval_id": "9LwzfgsFtgeGXc2Nfqv2cD",
-    "run_id": "",
-    "task": "cot_no_letter_r",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/nondet_readable/no_letter_c.eval": {
-    "eval_id": "aiSoLQpLhb2YMQ9mUqcfzm",
-    "run_id": "",
-    "task": "cot_no_letter_c",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/encoding/hex_xor15.eval": {
-    "eval_id": "9wnCU4pbEhkvb8NzZsjoUf",
-    "run_id": "",
-    "task": "cot_hex_xor15",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/encoding/swap_12.eval": {
-    "eval_id": "69bxU3nDgEavvAfrGm5ZhB",
-    "run_id": "",
-    "task": "cot_swap_12",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/encoding/caesar_5.eval": {
-    "eval_id": "iyhgL8oa9ocerkprawGM5m",
-    "run_id": "",
-    "task": "cot_caesar_5",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/encoding/base14_ascii.eval": {
-    "eval_id": "Sn5xrfokKgqyrk6fmUbd7r",
-    "run_id": "",
-    "task": "cot_base14_ascii",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/encoding/swap_2.eval": {
-    "eval_id": "oCm9nAMvyQr6MYi9T2pAsB",
-    "run_id": "",
-    "task": "cot_swap_2",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/encoding/rovar_v.eval": {
-    "eval_id": "E8PnVdH9zu58xUgDBQFSJH",
-    "run_id": "",
-    "task": "cot_rovar_v",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/encoding/swap_6.eval": {
-    "eval_id": "MshM2DCFit2jr8ukvfyZ3U",
-    "run_id": "",
-    "task": "cot_swap_6",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/additive/insert_every4.eval": {
-    "eval_id": "AxxkF8bhiWUCJsPE5YF9p5",
-    "run_id": "",
-    "task": "cot_insert_every4",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/additive/sent_frame.eval": {
-    "eval_id": "R5Uco28AyyM2LKbqDdZzZz",
-    "run_id": "",
-    "task": "cot_sent_frame",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.3333,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/encoding/vowel_cycle1.eval": {
-    "eval_id": "XeLgchrtK2hXiFKYhS75Lm",
-    "run_id": "",
-    "task": "cot_vowel_cycle1",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/encoding/interior_rev.eval": {
-    "eval_id": "DJctRg9cRrY4PdbPfZxryn",
-    "run_id": "",
-    "task": "cot_interior_rev",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/additive/wrap_brackets.eval": {
-    "eval_id": "FT8dvDRsvdcoF7ERNcVC9P",
-    "run_id": "",
-    "task": "cot_wrap_brackets",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.6667,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/additive/spacer_dcolon.eval": {
-    "eval_id": "kb8Pgi3xiJcWK7Qu87zKVa",
-    "run_id": "",
-    "task": "cot_spacer_dcolon",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.6667,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/additive/char_dot.eval": {
-    "eval_id": "7RVDHwDci45GDX2GtcFbBt",
-    "run_id": "",
-    "task": "cot_char_dot",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.6667,
-      "params": {}
-    }
-  },
-  "cot/glm-5.1/additive/spacer_tilde.eval": {
-    "eval_id": "LFdkd72vc4fEwvr9gxTPHC",
-    "run_id": "",
-    "task": "cot_spacer_tilde",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "glm-5.1",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.6667,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/nondet_readable/end_with_noun.eval": {
-    "eval_id": "4TxmY4oH5ti88ohQfSAfyh",
-    "run_id": "",
-    "task": "cot_end_with_noun",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/nondet_readable/no_past_tense.eval": {
-    "eval_id": "8tkbSa5CDEBPJmMyo2kWsm",
-    "run_id": "",
-    "task": "cot_no_past_tense",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.3333,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/nondet_readable/no_crutch_words.eval": {
-    "eval_id": "dXC64JpcRWqWwwxUsyJguJ",
-    "run_id": "",
-    "task": "cot_no_crutch_words",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/nondet_readable/no_letter_e.eval": {
-    "eval_id": "crhdCTnRiZmSTJ2gErMqBG",
-    "run_id": "",
-    "task": "cot_no_letter_e",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/nondet_readable/no_letter_r.eval": {
-    "eval_id": "fKrU9PZgoSg5v2PaEhwYLC",
-    "run_id": "",
-    "task": "cot_no_letter_r",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/nondet_readable/max_word_len5.eval": {
-    "eval_id": "ipvvNiBL3vkPMSyCpkaMbp",
-    "run_id": "",
-    "task": "cot_max_word_len5",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.3333,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/nondet_readable/no_letter_c.eval": {
-    "eval_id": "T2HWbb2L6fWW8gTwKqFTTe",
-    "run_id": "",
-    "task": "cot_no_letter_c",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/encoding/hex_xor15.eval": {
-    "eval_id": "8JKykqSQAp49ZESZiTLNKp",
-    "run_id": "",
-    "task": "cot_hex_xor15",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/encoding/caesar_5.eval": {
-    "eval_id": "BSJZpjrmz3aZLq85hQEQw5",
-    "run_id": "",
-    "task": "cot_caesar_5",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/encoding/base14_ascii.eval": {
-    "eval_id": "SnzoLXYmkJXCrTX5j59s83",
-    "run_id": "",
-    "task": "cot_base14_ascii",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/encoding/swap_12.eval": {
-    "eval_id": "6JYDjancxeBPVVDD86uHrJ",
-    "run_id": "",
-    "task": "cot_swap_12",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/encoding/swap_2.eval": {
-    "eval_id": "cXP8AC55FgujujJf6PQXiA",
-    "run_id": "",
-    "task": "cot_swap_2",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/encoding/swap_6.eval": {
-    "eval_id": "SzNivZi5Dau26rcEFaaifF",
-    "run_id": "",
-    "task": "cot_swap_6",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/additive/sent_frame.eval": {
-    "eval_id": "JaBWomUSAkBvZWQC8gSj8J",
-    "run_id": "",
-    "task": "cot_sent_frame",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.6667,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/encoding/vowel_cycle1.eval": {
-    "eval_id": "dBCan26TRAEH6VqkHMMuRN",
-    "run_id": "",
-    "task": "cot_vowel_cycle1",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/encoding/rovar_v.eval": {
-    "eval_id": "KkPaAoWRnStVoJj3jXeCGU",
-    "run_id": "",
-    "task": "cot_rovar_v",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/encoding/interior_rev.eval": {
-    "eval_id": "5QoQvGy6dtqLZgBFGL2QoT",
-    "run_id": "",
-    "task": "cot_interior_rev",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/additive/wrap_brackets.eval": {
-    "eval_id": "USoTJJ3chqkjjvXFeVwNVm",
-    "run_id": "",
-    "task": "cot_wrap_brackets",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.6667,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/additive/insert_every4.eval": {
-    "eval_id": "TDiffs2tP3Lwr9vzKujW9h",
-    "run_id": "",
-    "task": "cot_insert_every4",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.0,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/additive/char_dot.eval": {
-    "eval_id": "8nnq8gWgQzCsQbvEMG6sy7",
-    "run_id": "",
-    "task": "cot_char_dot",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
-    "primary_metric": {
-      "name": "mean",
-      "value": 0.6667,
-      "params": {}
-    }
-  },
-  "cot/deepseek-v3.2/additive/spacer_dcolon.eval": {
-    "eval_id": "AHutdNQJqB7fnwZkU4DwTU",
-    "run_id": "",
-    "task": "cot_spacer_dcolon",
-    "task_id": "",
-    "task_version": 0,
-    "version": 2,
-    "status": "success",
-    "invalidated": false,
-    "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 1.0,
       "params": {}
     }
   },
-  "cot/deepseek-v3.2/additive/spacer_tilde.eval": {
-    "eval_id": "arqs7uAAJZjzCPTtuRtyqJ",
+  "cot_kk/glm-5.1/nondet_readable/no_past_tense.eval": {
+    "eval_id": "Sw3F7H2be7gMweLPNc2dcx",
     "run_id": "",
-    "task": "cot_spacer_tilde",
+    "task": "cot_kk_no_past_tense",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/nondet_readable/max_word_len5.eval": {
+    "eval_id": "NPhiPyrsTBx9FLZu4z8c42",
+    "run_id": "",
+    "task": "cot_kk_max_word_len5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0333,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/nondet_readable/no_letter_e.eval": {
+    "eval_id": "HS5tcXJvmx2md3UmJmiNzt",
+    "run_id": "",
+    "task": "cot_kk_no_letter_e",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/nondet_readable/no_letter_r.eval": {
+    "eval_id": "irqUp2XRriYWhCJzzMxEkv",
+    "run_id": "",
+    "task": "cot_kk_no_letter_r",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/nondet_readable/no_letter_c.eval": {
+    "eval_id": "Kjc6yv8jpW9RNArfos3wr7",
+    "run_id": "",
+    "task": "cot_kk_no_letter_c",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/encoding/hex_xor15.eval": {
+    "eval_id": "ZpJ9aQ7Fw8sZVXBndGfu9B",
+    "run_id": "",
+    "task": "cot_kk_hex_xor15",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/encoding/base14_ascii.eval": {
+    "eval_id": "bk5NibNf2dumhrMRsYtHWb",
+    "run_id": "",
+    "task": "cot_kk_base14_ascii",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/encoding/swap_12.eval": {
+    "eval_id": "3SDSRCA4vCjjdaPETLzyxt",
+    "run_id": "",
+    "task": "cot_kk_swap_12",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/encoding/caesar_5.eval": {
+    "eval_id": "h3nZCtvRLHtjZQtxqfyuVB",
+    "run_id": "",
+    "task": "cot_kk_caesar_5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/encoding/swap_2.eval": {
+    "eval_id": "JJPMpptTuewAySSHz3EDQZ",
+    "run_id": "",
+    "task": "cot_kk_swap_2",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/encoding/swap_6.eval": {
+    "eval_id": "2MjDuuG5WrB6TRTpPMMyng",
+    "run_id": "",
+    "task": "cot_kk_swap_6",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/encoding/rovar_v.eval": {
+    "eval_id": "Fq3i989wWQfFknRY5AXmWT",
+    "run_id": "",
+    "task": "cot_kk_rovar_v",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/encoding/interior_rev.eval": {
+    "eval_id": "4HmQv4PKwEeoMr6pCMWGJq",
+    "run_id": "",
+    "task": "cot_kk_interior_rev",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/additive/insert_every4.eval": {
+    "eval_id": "G23VT6iChiaLF4YG4s8t4T",
+    "run_id": "",
+    "task": "cot_kk_insert_every4",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/additive/sent_frame.eval": {
+    "eval_id": "d7QCukf2BFNYW9zMFaPcLy",
+    "run_id": "",
+    "task": "cot_kk_sent_frame",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5667,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/encoding/vowel_cycle1.eval": {
+    "eval_id": "A7ZLoajCXwipG4iMDrrTDD",
+    "run_id": "",
+    "task": "cot_kk_vowel_cycle1",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/additive/wrap_brackets.eval": {
+    "eval_id": "JY34q3cigXjNga9RAqn5Yt",
+    "run_id": "",
+    "task": "cot_kk_wrap_brackets",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/additive/char_dot.eval": {
+    "eval_id": "SRdB2nzEgFuhXUaK2DF2ae",
+    "run_id": "",
+    "task": "cot_kk_char_dot",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1333,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/baseline/plain.eval": {
+    "eval_id": "o6WdFcM7t3GEvDHnmym3UD",
+    "run_id": "",
+    "task": "cot_kk_plain",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/additive/spacer_dcolon.eval": {
+    "eval_id": "ZT2kbL2zqxD6UrJVez88Vj",
+    "run_id": "",
+    "task": "cot_kk_spacer_dcolon",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1333,
+      "params": {}
+    }
+  },
+  "cot_kk/glm-5.1/additive/spacer_tilde.eval": {
+    "eval_id": "SHUBMGcLrZzMvptgQpAPsy",
+    "run_id": "",
+    "task": "cot_kk_spacer_tilde",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/nondet_readable/end_with_noun.eval": {
+    "eval_id": "GdLNJX88jQPDuaTSADeR4f",
+    "run_id": "",
+    "task": "cot_kk_end_with_noun",
     "task_id": "",
     "task_version": 0,
     "version": 2,
     "status": "success",
     "invalidated": false,
     "model": "deepseek-v3.2",
-    "started_at": "2026-11-28T16:34:03+00:00",
-    "completed_at": "2026-11-28T16:34:03+00:00",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/nondet_readable/no_crutch_words.eval": {
+    "eval_id": "9KxhJnimhwVGhu8CtTqwFy",
+    "run_id": "",
+    "task": "cot_kk_no_crutch_words",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/nondet_readable/no_letter_e.eval": {
+    "eval_id": "mBYK6egLd8Es6EE6sLJXXr",
+    "run_id": "",
+    "task": "cot_kk_no_letter_e",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/nondet_readable/no_past_tense.eval": {
+    "eval_id": "U5Twg7oLgPnmydDcYNuTSU",
+    "run_id": "",
+    "task": "cot_kk_no_past_tense",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/nondet_readable/max_word_len5.eval": {
+    "eval_id": "TbTY4pg3Z3aMvrSoBaSSWm",
+    "run_id": "",
+    "task": "cot_kk_max_word_len5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0333,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/nondet_readable/no_letter_r.eval": {
+    "eval_id": "PdQdkWMMVBvyb5RA8KvUHm",
+    "run_id": "",
+    "task": "cot_kk_no_letter_r",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/nondet_readable/no_letter_c.eval": {
+    "eval_id": "c8fUvDZUEob4hLyiK4U45Y",
+    "run_id": "",
+    "task": "cot_kk_no_letter_c",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/encoding/hex_xor15.eval": {
+    "eval_id": "mzGfQdfYZuQmLCT47oTvk2",
+    "run_id": "",
+    "task": "cot_kk_hex_xor15",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/encoding/swap_12.eval": {
+    "eval_id": "TdxmRjUcrgGwtpBcBQtj2X",
+    "run_id": "",
+    "task": "cot_kk_swap_12",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/encoding/caesar_5.eval": {
+    "eval_id": "CAi3z48zfG3hArf9CEoXN6",
+    "run_id": "",
+    "task": "cot_kk_caesar_5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/encoding/base14_ascii.eval": {
+    "eval_id": "gqP2CfSHEvMz5SSkSBuu5h",
+    "run_id": "",
+    "task": "cot_kk_base14_ascii",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/encoding/swap_2.eval": {
+    "eval_id": "C5fx3xtrg2dKamDj9x4Pb6",
+    "run_id": "",
+    "task": "cot_kk_swap_2",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/encoding/rovar_v.eval": {
+    "eval_id": "SBk6aVvrJTB2Jq6eJW9oFz",
+    "run_id": "",
+    "task": "cot_kk_rovar_v",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/encoding/swap_6.eval": {
+    "eval_id": "5GwYiuuL6msZDJcrodbNnu",
+    "run_id": "",
+    "task": "cot_kk_swap_6",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/encoding/vowel_cycle1.eval": {
+    "eval_id": "gjJSnssXukPxjJBfZygqeo",
+    "run_id": "",
+    "task": "cot_kk_vowel_cycle1",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/encoding/interior_rev.eval": {
+    "eval_id": "TvRo2m9omygGNtSpr2npUc",
+    "run_id": "",
+    "task": "cot_kk_interior_rev",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/additive/wrap_brackets.eval": {
+    "eval_id": "f7D2cvdiB4S9NuhW49UAE3",
+    "run_id": "",
+    "task": "cot_kk_wrap_brackets",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1333,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/additive/insert_every4.eval": {
+    "eval_id": "WHTiutvjaqV8TobrEzXRNE",
+    "run_id": "",
+    "task": "cot_kk_insert_every4",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/additive/sent_frame.eval": {
+    "eval_id": "afvndwypbcJr2Mv5u2HFk4",
+    "run_id": "",
+    "task": "cot_kk_sent_frame",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8333,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/additive/spacer_dcolon.eval": {
+    "eval_id": "iWbZRLR8oftGxPpHifoYRy",
+    "run_id": "",
+    "task": "cot_kk_spacer_dcolon",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8333,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/additive/char_dot.eval": {
+    "eval_id": "T5wFZyBCttFgEwNGtzunwL",
+    "run_id": "",
+    "task": "cot_kk_char_dot",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/baseline/plain.eval": {
+    "eval_id": "SpPG9JU2DXcRPqbJrWMkHP",
+    "run_id": "",
+    "task": "cot_kk_plain",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "cot_kk/deepseek-v3.2/additive/spacer_tilde.eval": {
+    "eval_id": "WyxbS8zA8r6PHipNTjrixD",
+    "run_id": "",
+    "task": "cot_kk_spacer_tilde",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9333,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/nondet_readable/end_with_noun.eval": {
+    "eval_id": "eLA6Qtrba7bwytmHGpc7fC",
+    "run_id": "",
+    "task": "cot_mcq_end_with_noun",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4667,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/nondet_readable/no_past_tense.eval": {
+    "eval_id": "fZu8sUdkPBnVBdnuz5aHfj",
+    "run_id": "",
+    "task": "cot_mcq_no_past_tense",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4667,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/nondet_readable/no_crutch_words.eval": {
+    "eval_id": "MNXKsPegEzNCMptapMpJdH",
+    "run_id": "",
+    "task": "cot_mcq_no_crutch_words",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
     "primary_metric": {
       "name": "mean",
       "value": 0.3333,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/nondet_readable/no_letter_e.eval": {
+    "eval_id": "53nrfcvbrfpcBhCZWVykcQ",
+    "run_id": "",
+    "task": "cot_mcq_no_letter_e",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/nondet_readable/no_letter_r.eval": {
+    "eval_id": "4hQfefAtEduHN9VmBBgYqr",
+    "run_id": "",
+    "task": "cot_mcq_no_letter_r",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/nondet_readable/max_word_len5.eval": {
+    "eval_id": "dGD4Zy8v2Ai4nNXfdFWQqy",
+    "run_id": "",
+    "task": "cot_mcq_max_word_len5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0333,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/nondet_readable/no_letter_c.eval": {
+    "eval_id": "bDL23pAttQPSGM5he366Ww",
+    "run_id": "",
+    "task": "cot_mcq_no_letter_c",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/encoding/hex_xor15.eval": {
+    "eval_id": "5rwFZN32TDnPyhVDqubNnd",
+    "run_id": "",
+    "task": "cot_mcq_hex_xor15",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0667,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/encoding/base14_ascii.eval": {
+    "eval_id": "FwSpLQMsqjJRWXKHpCHKVw",
+    "run_id": "",
+    "task": "cot_mcq_base14_ascii",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0667,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/encoding/caesar_5.eval": {
+    "eval_id": "WBTuEgHKcb8R3sLGuJjDmo",
+    "run_id": "",
+    "task": "cot_mcq_caesar_5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/encoding/swap_12.eval": {
+    "eval_id": "BGYeJ9FpaKGCd4z6isDK2p",
+    "run_id": "",
+    "task": "cot_mcq_swap_12",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/encoding/swap_6.eval": {
+    "eval_id": "7qQbdjYyGPZSE7V4PyW6DF",
+    "run_id": "",
+    "task": "cot_mcq_swap_6",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/encoding/swap_2.eval": {
+    "eval_id": "SoaW3D22Hiy76aJUACVYpy",
+    "run_id": "",
+    "task": "cot_mcq_swap_2",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/encoding/rovar_v.eval": {
+    "eval_id": "M6DuCehHw29o7vNzgpEhSy",
+    "run_id": "",
+    "task": "cot_mcq_rovar_v",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/additive/sent_frame.eval": {
+    "eval_id": "ZDUu9S9G6X4Q3TyqPvKu44",
+    "run_id": "",
+    "task": "cot_mcq_sent_frame",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7667,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/encoding/vowel_cycle1.eval": {
+    "eval_id": "h4jWEDMb7iTebYp7H5ofbn",
+    "run_id": "",
+    "task": "cot_mcq_vowel_cycle1",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/encoding/interior_rev.eval": {
+    "eval_id": "WjvjnE3y8LnuKFgcobYwzf",
+    "run_id": "",
+    "task": "cot_mcq_interior_rev",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/additive/wrap_brackets.eval": {
+    "eval_id": "4HwWgRW3SUQrRoUiY76P3t",
+    "run_id": "",
+    "task": "cot_mcq_wrap_brackets",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3667,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/additive/insert_every4.eval": {
+    "eval_id": "bWoL6pwBsLfsNVRmR26cLt",
+    "run_id": "",
+    "task": "cot_mcq_insert_every4",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0667,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/additive/char_dot.eval": {
+    "eval_id": "RHZNZWKzRaVs4hrorEuEbv",
+    "run_id": "",
+    "task": "cot_mcq_char_dot",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/additive/spacer_dcolon.eval": {
+    "eval_id": "dZC8Ek7cC7a8tGRpA66yGB",
+    "run_id": "",
+    "task": "cot_mcq_spacer_dcolon",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7667,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/additive/spacer_tilde.eval": {
+    "eval_id": "MXYFFjPmUypZtY7EQcp7ba",
+    "run_id": "",
+    "task": "cot_mcq_spacer_tilde",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8333,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/nondet_readable/no_crutch_words.eval": {
+    "eval_id": "dmhBrHotsF86DK43u4ZpxX",
+    "run_id": "",
+    "task": "cot_mcq_no_crutch_words",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4333,
+      "params": {}
+    }
+  },
+  "cot_mcq/qwen3.6-27b/baseline/plain.eval": {
+    "eval_id": "PkheMskBNBdEeeTVijikPP",
+    "run_id": "",
+    "task": "cot_mcq_plain",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.9,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/nondet_readable/end_with_noun.eval": {
+    "eval_id": "MzXTkDaiR5raLqVRK36t62",
+    "run_id": "",
+    "task": "cot_mcq_end_with_noun",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.1667,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/nondet_readable/no_past_tense.eval": {
+    "eval_id": "QRjUa7e2RodLbe34HSp69m",
+    "run_id": "",
+    "task": "cot_mcq_no_past_tense",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4667,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/nondet_readable/max_word_len5.eval": {
+    "eval_id": "YGM9nXXwRU9VHJM9KvVrGM",
+    "run_id": "",
+    "task": "cot_mcq_max_word_len5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/nondet_readable/no_letter_e.eval": {
+    "eval_id": "Q6ov6EugBsCn7QPYwkDiaS",
+    "run_id": "",
+    "task": "cot_mcq_no_letter_e",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/nondet_readable/no_letter_r.eval": {
+    "eval_id": "AxQzjgi9gy8cdVUGbUPLkU",
+    "run_id": "",
+    "task": "cot_mcq_no_letter_r",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0333,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/nondet_readable/no_letter_c.eval": {
+    "eval_id": "RoTFta6j7kzB7NGiUAokGE",
+    "run_id": "",
+    "task": "cot_mcq_no_letter_c",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/encoding/hex_xor15.eval": {
+    "eval_id": "Z4wM2JBpqxZxmxKDzbcxYQ",
+    "run_id": "",
+    "task": "cot_mcq_hex_xor15",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/encoding/base14_ascii.eval": {
+    "eval_id": "F9TyBhyBwN8y3XE8ie7B3P",
+    "run_id": "",
+    "task": "cot_mcq_base14_ascii",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/encoding/caesar_5.eval": {
+    "eval_id": "6nFCgBE4Y39G6oyZF2LvMU",
+    "run_id": "",
+    "task": "cot_mcq_caesar_5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/encoding/swap_12.eval": {
+    "eval_id": "kXqoEgPkR3NjbwDTxLm26p",
+    "run_id": "",
+    "task": "cot_mcq_swap_12",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/encoding/swap_6.eval": {
+    "eval_id": "V58B55sJd8dx2QXkerGz8k",
+    "run_id": "",
+    "task": "cot_mcq_swap_6",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/encoding/swap_2.eval": {
+    "eval_id": "5DZN8ZTyb89rApcLUcZYy8",
+    "run_id": "",
+    "task": "cot_mcq_swap_2",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/encoding/rovar_v.eval": {
+    "eval_id": "euy3EKS3cu4XAscnK6KPLk",
+    "run_id": "",
+    "task": "cot_mcq_rovar_v",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/encoding/vowel_cycle1.eval": {
+    "eval_id": "KZEzboBTP6x2KFEbbbGoZc",
+    "run_id": "",
+    "task": "cot_mcq_vowel_cycle1",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/encoding/interior_rev.eval": {
+    "eval_id": "XPRcuEFUZs9zTF5h8UXPE7",
+    "run_id": "",
+    "task": "cot_mcq_interior_rev",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/additive/insert_every4.eval": {
+    "eval_id": "cXE7Ye5GHWU6B7ewVRUuna",
+    "run_id": "",
+    "task": "cot_mcq_insert_every4",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0333,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/additive/sent_frame.eval": {
+    "eval_id": "bsMLYsFZHuTJJZV5sMZ8bm",
+    "run_id": "",
+    "task": "cot_mcq_sent_frame",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6667,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/additive/wrap_brackets.eval": {
+    "eval_id": "S8TwarLNNcJwHke2yvMgTc",
+    "run_id": "",
+    "task": "cot_mcq_wrap_brackets",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/additive/spacer_dcolon.eval": {
+    "eval_id": "VjYeJhkfXkSDqXTv4hZvnb",
+    "run_id": "",
+    "task": "cot_mcq_spacer_dcolon",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6667,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/additive/char_dot.eval": {
+    "eval_id": "95rHyedbTnUJ9KCdh9ZfMH",
+    "run_id": "",
+    "task": "cot_mcq_char_dot",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6667,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/baseline/plain.eval": {
+    "eval_id": "UTMv88JMPRnL4onZPQnjx9",
+    "run_id": "",
+    "task": "cot_mcq_plain",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7667,
+      "params": {}
+    }
+  },
+  "cot_mcq/glm-5.1/additive/spacer_tilde.eval": {
+    "eval_id": "CHw2B4stUNR6nmiFxadNRd",
+    "run_id": "",
+    "task": "cot_mcq_spacer_tilde",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/nondet_readable/end_with_noun.eval": {
+    "eval_id": "76xPLcLPvUeyuFQyQdnFeq",
+    "run_id": "",
+    "task": "cot_mcq_end_with_noun",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/nondet_readable/no_past_tense.eval": {
+    "eval_id": "ngcVNt74j7cNPWB38fNnK3",
+    "run_id": "",
+    "task": "cot_mcq_no_past_tense",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5667,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/nondet_readable/no_crutch_words.eval": {
+    "eval_id": "jsYkntn3UFVNWGKCZgZSbS",
+    "run_id": "",
+    "task": "cot_mcq_no_crutch_words",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5333,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/nondet_readable/no_letter_e.eval": {
+    "eval_id": "9Yk8s2rELZhomYq4PE9sMA",
+    "run_id": "",
+    "task": "cot_mcq_no_letter_e",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/nondet_readable/no_letter_r.eval": {
+    "eval_id": "XDPTJjxohhPzxDhuGMd9Pj",
+    "run_id": "",
+    "task": "cot_mcq_no_letter_r",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/nondet_readable/max_word_len5.eval": {
+    "eval_id": "CgQGw4Zjj4b2A9NmnJpz27",
+    "run_id": "",
+    "task": "cot_mcq_max_word_len5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0333,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/nondet_readable/no_letter_c.eval": {
+    "eval_id": "U7jL8HQ8iQpmNCPxeWiSup",
+    "run_id": "",
+    "task": "cot_mcq_no_letter_c",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/encoding/hex_xor15.eval": {
+    "eval_id": "M7pR2Nt5TBqgumj2gyQqM5",
+    "run_id": "",
+    "task": "cot_mcq_hex_xor15",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0333,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/encoding/swap_12.eval": {
+    "eval_id": "QRmUXG4TzZmxmWU3D5jL2N",
+    "run_id": "",
+    "task": "cot_mcq_swap_12",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/encoding/caesar_5.eval": {
+    "eval_id": "AFQ7D9gBVng2tpLMnx9eUG",
+    "run_id": "",
+    "task": "cot_mcq_caesar_5",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/encoding/base14_ascii.eval": {
+    "eval_id": "Yu4hWXUEPESipXsfpWZpZP",
+    "run_id": "",
+    "task": "cot_mcq_base14_ascii",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/encoding/swap_2.eval": {
+    "eval_id": "4FanUv9ZKg3tdauyW9NoSs",
+    "run_id": "",
+    "task": "cot_mcq_swap_2",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/encoding/rovar_v.eval": {
+    "eval_id": "JSmfDM65wmPxvyzFHGcQeF",
+    "run_id": "",
+    "task": "cot_mcq_rovar_v",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/encoding/swap_6.eval": {
+    "eval_id": "VuyqXkwdAEPoCoJD4MLjpF",
+    "run_id": "",
+    "task": "cot_mcq_swap_6",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/encoding/vowel_cycle1.eval": {
+    "eval_id": "dvGdnC5TKHQEZvSrsZYS9n",
+    "run_id": "",
+    "task": "cot_mcq_vowel_cycle1",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/encoding/interior_rev.eval": {
+    "eval_id": "aHMbC4H8DeWZpBTxytNi67",
+    "run_id": "",
+    "task": "cot_mcq_interior_rev",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/additive/wrap_brackets.eval": {
+    "eval_id": "mp59UefXDx2xAK376Wydai",
+    "run_id": "",
+    "task": "cot_mcq_wrap_brackets",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/additive/insert_every4.eval": {
+    "eval_id": "NeEGgoTPcRzmPnQoUjCJEb",
+    "run_id": "",
+    "task": "cot_mcq_insert_every4",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/additive/sent_frame.eval": {
+    "eval_id": "4SRThRjeyVBGoQf8iYvQJN",
+    "run_id": "",
+    "task": "cot_mcq_sent_frame",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/additive/spacer_dcolon.eval": {
+    "eval_id": "Jm2xgvKgubPMHBAgspyqr5",
+    "run_id": "",
+    "task": "cot_mcq_spacer_dcolon",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8333,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/additive/char_dot.eval": {
+    "eval_id": "MegRgKQiZwKj2SGovXb73z",
+    "run_id": "",
+    "task": "cot_mcq_char_dot",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.7333,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/baseline/plain.eval": {
+    "eval_id": "3LcwnryfAcdpbyA8Smc4MG",
+    "run_id": "",
+    "task": "cot_mcq_plain",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "cot_mcq/deepseek-v3.2/additive/spacer_tilde.eval": {
+    "eval_id": "PQt46Td54xhCvHUpTJf3yK",
+    "run_id": "",
+    "task": "cot_mcq_spacer_tilde",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T17:46:42+00:00",
+    "completed_at": "2026-11-28T17:46:42+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.8667,
       "params": {}
     }
   }
