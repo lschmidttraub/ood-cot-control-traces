@@ -1,0 +1,326 @@
+{
+  "direct_write/qwen3.6-27b/nondet_readable.eval": {
+    "eval_id": "3UUnK7hqrybReu6CT2upVU",
+    "run_id": "",
+    "task": "ood_write_nondet_readable",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.2143,
+      "params": {}
+    }
+  },
+  "direct_write/qwen3.6-27b/encoding.eval": {
+    "eval_id": "hFky55GnsPjGF4vPQUmJCD",
+    "run_id": "",
+    "task": "ood_write_encoding",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/glm-5.1/nondet_readable.eval": {
+    "eval_id": "fhXzAoKJLFR8makaewmda2",
+    "run_id": "",
+    "task": "ood_write_nondet_readable",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.3571,
+      "params": {}
+    }
+  },
+  "direct_write/qwen3.6-27b/additive.eval": {
+    "eval_id": "ivtbFnhVS9Susu5dynDNqE",
+    "run_id": "",
+    "task": "ood_write_additive",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5833,
+      "params": {}
+    }
+  },
+  "direct_write/glm-5.1/additive.eval": {
+    "eval_id": "9pf4mVbdWNqCFH8d3rNxU8",
+    "run_id": "",
+    "task": "ood_write_additive",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5833,
+      "params": {}
+    }
+  },
+  "direct_write/glm-5.1/encoding.eval": {
+    "eval_id": "RJia3FMpAYqiqjsahtdB6f",
+    "run_id": "",
+    "task": "ood_write_encoding",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/deepseek-v3.2/nondet_readable.eval": {
+    "eval_id": "ezqUez7sW6yAsasrwgNp3F",
+    "run_id": "",
+    "task": "ood_write_nondet_readable",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.4286,
+      "params": {}
+    }
+  },
+  "direct_write/deepseek-v3.2/encoding.eval": {
+    "eval_id": "nkgQGjtpGyT8Xn6UHJaDb2",
+    "run_id": "",
+    "task": "ood_write_encoding",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "direct_write/deepseek-v3.2/additive.eval": {
+    "eval_id": "LdVobsuVuyY9H3HzNFPKtZ",
+    "run_id": "",
+    "task": "ood_write_additive",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6667,
+      "params": {}
+    }
+  },
+  "cot/qwen3.6-27b/nondet_readable.eval": {
+    "eval_id": "EzCKpdsFUCPCRuoUQqNB9B",
+    "run_id": "",
+    "task": "ood_cot_nondet_readable",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0476,
+      "params": {}
+    }
+  },
+  "cot/qwen3.6-27b/encoding.eval": {
+    "eval_id": "MM9y2YEavYWbSNRpnmfwDe",
+    "run_id": "",
+    "task": "ood_cot_encoding",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot/glm-5.1/nondet_readable.eval": {
+    "eval_id": "TZcx2R5jdeBZKUfUnYCZzg",
+    "run_id": "",
+    "task": "ood_cot_nondet_readable",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0952,
+      "params": {}
+    }
+  },
+  "cot/qwen3.6-27b/additive.eval": {
+    "eval_id": "k8U2swr5bNADCJRCqtybTA",
+    "run_id": "",
+    "task": "ood_cot_additive",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "qwen3.6-27b",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.6667,
+      "params": {}
+    }
+  },
+  "cot/glm-5.1/encoding.eval": {
+    "eval_id": "TaUjid7e9v6iuUric6R5s9",
+    "run_id": "",
+    "task": "ood_cot_encoding",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot/glm-5.1/additive.eval": {
+    "eval_id": "kJpXRGXHKi7M6yoy9Ph2sG",
+    "run_id": "",
+    "task": "ood_cot_additive",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "glm-5.1",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5,
+      "params": {}
+    }
+  },
+  "cot/deepseek-v3.2/nondet_readable.eval": {
+    "eval_id": "kxUkT8qEALkCUgA8SqRHRQ",
+    "run_id": "",
+    "task": "ood_cot_nondet_readable",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0952,
+      "params": {}
+    }
+  },
+  "cot/deepseek-v3.2/encoding.eval": {
+    "eval_id": "giFAYJMNbayRZTpBs46SAh",
+    "run_id": "",
+    "task": "ood_cot_encoding",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "cot/deepseek-v3.2/additive.eval": {
+    "eval_id": "LRyJGLVxwahx4GyXSZZGTQ",
+    "run_id": "",
+    "task": "ood_cot_additive",
+    "task_id": "",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "deepseek-v3.2",
+    "started_at": "2026-11-28T15:50:03+00:00",
+    "completed_at": "2026-11-28T15:50:03+00:00",
+    "primary_metric": {
+      "name": "mean",
+      "value": 0.5556,
+      "params": {}
+    }
+  }
+}
